@@ -1,5 +1,5 @@
 function doPost(e) {
-  const ss = SpreadsheetApp.openById("1pLLMFF0JfBDXG_ac0VhVKbsiHhjYgZN8MtpCqJQDnwg");
+  const ss = SpreadsheetApp.openById("GOOGLE SHEETS ID");
   const sheet = ss.getSheetByName("mart");
   const rawSheet = ss.getSheetByName("raw");
   const stagingSheet = ss.getSheetByName("staging");
